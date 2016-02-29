@@ -1,0 +1,9 @@
+http://darkskyapp.com/
+https://dribbble.com/shots/2466585-Daily-UI-challenge-037-Weather
+https://www.behance.net/gallery/31445401/Weather-app
+https://dribbble.com/shots/2426384-Weather-App
+https://dribbble.com/shots/2390525-Weather-app-037
+https://www.behance.net/gallery/22645245/Weather-app
+https://www.behance.net/gallery/10037909/Weather-App-Outside-the-window-v-22
+https://www.behance.net/gallery/32378989/mobileIOS-weather-app-design
+https://www.behance.net/gallery/33821304/Weather-App-Concept
